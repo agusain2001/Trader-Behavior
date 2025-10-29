@@ -1,0 +1,51 @@
+{
+  "Closed PnL_sum": {
+    "u_stat": 3301.5,
+    "p_value": 0.41120724023909394,
+    "cliffs_delta": -0.07714884696016772,
+    "fear_n": 53,
+    "greed_n": 135
+  },
+  "Closed PnL_mean": {
+    "u_stat": 3366.5,
+    "p_value": 0.5300781400915175,
+    "cliffs_delta": -0.058979734451432564,
+    "fear_n": 53,
+    "greed_n": 135
+  },
+  "Closed PnL_median": {
+    "u_stat": 3743.0,
+    "p_value": 0.5301570594838838,
+    "cliffs_delta": 0.04626135569531796,
+    "fear_n": 53,
+    "greed_n": 135
+  },
+  "Closed PnL_count": {
+    "u_stat": 3248.0,
+    "p_value": 0.32702778093369955,
+    "cliffs_delta": -0.09210342417889587,
+    "fear_n": 53,
+    "greed_n": 135
+  },
+  "win_mean": {
+    "u_stat": 3236.0,
+    "p_value": 0.30863426290894347,
+    "cliffs_delta": -0.09545772187281622,
+    "fear_n": 53,
+    "greed_n": 135
+  },
+  "Size Tokens_sum": {
+    "u_stat": 3043.0,
+    "p_value": 0.1116706102503136,
+    "cliffs_delta": -0.14940600978336827,
+    "fear_n": 53,
+    "greed_n": 135
+  },
+  "Size Tokens_mean": {
+    "u_stat": 3010.0,
+    "p_value": 0.09121323580736121,
+    "cliffs_delta": -0.1586303284416492,
+    "fear_n": 53,
+    "greed_n": 135
+  }
+}
